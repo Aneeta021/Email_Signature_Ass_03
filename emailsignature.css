@@ -1,0 +1,93 @@
+body {
+  background-color: rgb(158, 191, 227);
+  margin: 0; /* remove default browser margin */
+  height: 100vh; /* make body take full height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .container-flow {
+  background-color: white;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;///
+} */
+
+.container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+   align-items: center;
+  width: 505px;
+  height: 260px;
+  padding: 10px;
+  border-radius: 4px;
+}
+h3{
+  color: rgb(39, 31, 255);
+ margin: 16px 0;
+}
+p{
+  color: rgb(156, 181, 195);
+  margin: 5px 0;
+}
+.box-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  width: 100%;
+}
+.box-pic {
+  flex: 1;
+  /* background-color: #22d32e; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box-pic img {
+  width: 130px;
+  height: 130px;
+  border-radius: 49%;
+}
+hr {
+  border: none;
+  height: 2px;
+  background-color: rgb(0, 17, 255);
+  margin: 0 10px 8px 0;
+}
+.box-divider {
+  width: 3px;
+  background-color: rgb(243, 196, 69);
+  margin: 23px 20px 10px 10px;
+  align-self: stretch;
+}
+.box-info {
+  flex: 3;
+  /* background-color: aquamarine; */
+  line-height: 0.5;
+  margin: 7px 0 0px;
+  /* padding: 0 10px;      
+  border-left: 3px solid orange; */
+}
+.icons span {
+  line-height: 1.4;
+  
+}
+.icon {
+  color: rgb(243, 196, 69);
+  margin: 0 6px 0 0;
+  width: 20px;
+}
+.icon-f {
+  color: rgb(243, 196, 69);
+  margin: 0 11px 0 0;
+  width: 20px;
+}
+.box-2 img {
+  width: 490px;
+}
